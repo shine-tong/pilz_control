@@ -1,0 +1,7 @@
+<launch>
+  <arg name="controller_name" default="manipulator_joint_trajectory_controller" />
+
+  <node name="fake_speed_override_node" pkg="sa2000h_hardware_support" type="fake_speed_override_node"/>
+  <node name="disable_speed_monitoring" pkg="rosservice" type="rosservice"
+        args="call --wait /sa2000h/$(arg controller_name)/monitor_cartesian_speed 'data: false'"/>
+</launch>

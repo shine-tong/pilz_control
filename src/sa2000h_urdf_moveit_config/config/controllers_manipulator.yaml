@@ -1,0 +1,5 @@
+controller_list:
+  - name: "sa2000h/manipulator_joint_trajectory_controller/"
+    action_ns: follow_joint_trajectory
+    type: FollowJointTrajectory
+    joints: [joint1, joint2, joint3, joint4, joint5, joint6, linear_axis_joint]
