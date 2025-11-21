@@ -1,0 +1,4 @@
+<launch>
+    <node pkg="sa2000h_planning" name="moveit_control_node" type="moveit_control.py" required="true" output="screen">
+    </node>
+</launch>
